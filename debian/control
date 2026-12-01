@@ -10,7 +10,11 @@ Build-Depends:
  gsettings-desktop-schemas-dev,
  intltool,
  libayatana-indicator3-dev,
- libboost-all-dev,
+ libayatana-appindicator3-dev,
+ libboost-dev,
+ libboost-date-time-dev,
+ libboost-program-options-dev,
+ libboost-serialization-dev,
  libdbusmenu-glib-dev,
  libdbusmenu-gtk3-dev,
  libgirepository-1.0-dev,
@@ -91,7 +95,6 @@ Architecture: all
 Pre-Depends:
  ${misc:Pre-Depends},
 Depends:
- gnome-shell (<< 49~),
  gnome-shell (>= 45~),
  workrave (>= ${source:Version}),
  ${misc:Depends},
